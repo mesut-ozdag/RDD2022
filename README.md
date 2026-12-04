@@ -4,7 +4,7 @@
 
 This repository contains the Supplementary Data file, the search and analysis code and the codebooks of the article above. The study is a meta-research measurement of how comparable the experiments of road damage detection studies that use the RDD2022 dataset are, and how completely these studies report their evaluation protocols. It starts from 554 OpenAlex records citing or mentioning RDD2022 and indexed by 12 October 2026; together with two supplementary searches, these records yielded 297 studies with confirmed use of the dataset, which were coded by model family and contribution type. For an analysis set of 21 studies, the experimental conditions were coded with a comparability matrix (subset, class set, test definition and data split), and reporting completeness was scored with the Protocol Reporting Completeness Index (PRCI), an exploratory eight-item index developed in this research.
 
-**Authors:** Mesut ÖZDAĞ¹\*, Gökay BOYNUKISA¹, Sude Yaren ÇELİK², Esra CANPOLAT², Saliha Cansu PULAT², Meryem ÜNALDI²
+**Authors:** Mesut ÖZDAĞ¹\*, Gökay BOYNUKISA¹, Sude Yaren ÇELİK², Esra CANPOLAT², Saliha Cansu PULAT², Meryem ÜNALDI², İsmail Rakıp KARAŞ²
 
 ¹ Department of Database, Network Design and Management, Vocational School of Information Technologies, Karabük University, Karabük, Türkiye  
 ² Department of Computer Engineering, Faculty of Computing and Informatics Science, Karabük University, Karabük, Türkiye  
